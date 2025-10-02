@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!--
+        IMPORTANTE: Servidor MCP usa stdio para comunicación JSON-RPC.
+        NO podemos escribir logs a stdout (contamina el JSON).
+        Deshabilitamos TODO el logging para mantener stdout limpio.
+    -->
+
+    <!-- Sin appenders = sin logs -->
+    <root level="OFF"/>
+</configuration>

@@ -1,0 +1,43 @@
+# Configuración del servidor MCP Financial
+
+spring:
+  application:
+    name: mcp-financial-server
+
+  # IMPORTANTE: Configuración para modo MCP (stdio)
+  main:
+    banner-mode: off
+    web-application-type: none
+
+  # Configuración del servidor MCP
+  ai:
+    mcp:
+      server:
+        # Nombre del servidor MCP que verán los clientes
+        name: financial-data-server
+        # Versión del protocolo MCP
+        version: 1.0.0
+        # Transporte: stdio para comunicación por entrada/salida estándar
+        transport: stdio
+
+# Configuración de las APIs externas
+financial:
+  apis:
+    # Alpha Vantage: API para datos de acciones
+    # Obtén tu API key gratuita en: https://www.alphavantage.co/support/#api-key
+    alpha-vantage:
+      base-url: https://www.alphavantage.co/query
+      api-key: ${ALPHA_VANTAGE_API_KEY:demo}
+      timeout-seconds: 10
+
+    # CoinGecko: API para datos de criptomonedas (no requiere API key)
+    coingecko:
+      base-url: https://api.coingecko.com/api/v3
+      timeout-seconds: 10
+
+# Configuración de logging
+# IMPORTANTE: Logging deshabilitado porque MCP usa stdio para JSON
+# Ver logback-spring.xml para más detalles
+logging:
+  level:
+    root: OFF
