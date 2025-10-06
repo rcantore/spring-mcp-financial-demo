@@ -1,4 +1,4 @@
-package com.educational.mcp.financial;
+package com.micheadprod.mcp.financial;
 
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.SpringApplication;

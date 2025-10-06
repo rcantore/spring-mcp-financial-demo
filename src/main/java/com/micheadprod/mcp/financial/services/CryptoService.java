@@ -1,9 +1,10 @@
-package com.educational.mcp.financial.services;
+package com.micheadprod.mcp.financial.services;
 
-import com.educational.mcp.financial.config.ApiConfiguration;
-import com.educational.mcp.financial.models.CryptoQuote;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.micheadprod.mcp.financial.config.ApiConfiguration;
+import com.micheadprod.mcp.financial.models.CryptoQuote;
+
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;

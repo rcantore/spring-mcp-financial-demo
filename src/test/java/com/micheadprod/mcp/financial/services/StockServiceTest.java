@@ -1,13 +1,15 @@
-package com.educational.mcp.financial.services;
+package com.micheadprod.mcp.financial.services;
 
-import com.educational.mcp.financial.config.ApiConfiguration;
-import com.educational.mcp.financial.models.StockQuote;
 import okhttp3.mockwebserver.MockResponse;
 import okhttp3.mockwebserver.MockWebServer;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.web.reactive.function.client.WebClient;
+
+import com.micheadprod.mcp.financial.config.ApiConfiguration;
+import com.micheadprod.mcp.financial.models.StockQuote;
+import com.micheadprod.mcp.financial.services.StockService;
 
 import java.io.IOException;
 import java.math.BigDecimal;

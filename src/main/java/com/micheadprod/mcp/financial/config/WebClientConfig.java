@@ -1,4 +1,4 @@
-package com.educational.mcp.financial.config;
+package com.micheadprod.mcp.financial.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

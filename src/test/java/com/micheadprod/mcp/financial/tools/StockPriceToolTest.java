@@ -1,9 +1,11 @@
-package com.educational.mcp.financial.tools;
+package com.micheadprod.mcp.financial.tools;
 
-import com.educational.mcp.financial.models.StockQuote;
-import com.educational.mcp.financial.services.StockService;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.micheadprod.mcp.financial.models.StockQuote;
+import com.micheadprod.mcp.financial.services.StockService;
+import com.micheadprod.mcp.financial.tools.StockPriceTool;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

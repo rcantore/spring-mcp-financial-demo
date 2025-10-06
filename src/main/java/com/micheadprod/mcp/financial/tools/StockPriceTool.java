@@ -1,8 +1,9 @@
-package com.educational.mcp.financial.tools;
+package com.micheadprod.mcp.financial.tools;
 
-import com.educational.mcp.financial.models.StockQuote;
-import com.educational.mcp.financial.services.StockService;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.micheadprod.mcp.financial.models.StockQuote;
+import com.micheadprod.mcp.financial.services.StockService;
+
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.ai.tool.annotation.Tool;

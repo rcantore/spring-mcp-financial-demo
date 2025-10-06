@@ -1,4 +1,4 @@
-package com.educational.mcp.financial.models;
+package com.micheadprod.mcp.financial.models;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.AllArgsConstructor;

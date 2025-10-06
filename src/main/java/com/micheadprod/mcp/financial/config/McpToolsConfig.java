@@ -1,12 +1,13 @@
-package com.educational.mcp.financial.config;
+package com.micheadprod.mcp.financial.config;
 
-import com.educational.mcp.financial.tools.CryptoPriceTool;
-import com.educational.mcp.financial.tools.MarketSummaryTool;
-import com.educational.mcp.financial.tools.StockPriceTool;
 import org.springframework.ai.tool.method.MethodToolCallbackProvider;
 import org.springframework.ai.tool.ToolCallbackProvider;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+
+import com.micheadprod.mcp.financial.tools.CryptoPriceTool;
+import com.micheadprod.mcp.financial.tools.MarketSummaryTool;
+import com.micheadprod.mcp.financial.tools.StockPriceTool;
 
 /**
  * Configuracion de los tools MCP.

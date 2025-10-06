@@ -1,4 +1,4 @@
-package com.educational.mcp.financial.config;
+package com.micheadprod.mcp.financial.config;
 
 import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;

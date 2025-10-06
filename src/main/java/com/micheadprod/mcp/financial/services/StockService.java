@@ -1,8 +1,9 @@
-package com.educational.mcp.financial.services;
+package com.micheadprod.mcp.financial.services;
 
-import com.educational.mcp.financial.config.ApiConfiguration;
-import com.educational.mcp.financial.models.StockQuote;
 import com.fasterxml.jackson.databind.JsonNode;
+import com.micheadprod.mcp.financial.config.ApiConfiguration;
+import com.micheadprod.mcp.financial.models.StockQuote;
+
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
